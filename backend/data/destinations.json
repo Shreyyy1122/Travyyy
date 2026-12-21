@@ -1,0 +1,90 @@
+[
+  {
+    "id": "goa",
+    "name": "Goa",
+    "state": "Goa",
+    "tagline": "Beaches, caf\u00e9s & coastal sunsets",
+    "description": "A relaxed coastal escape with lively beach belts, Portuguese-era lanes and waterside viewpoints.",
+    "budget": "\u20b92,500\u20134,500",
+    "days": 4,
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1200",
+    "accent": "#e5a45e"
+  },
+  {
+    "id": "jaipur",
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "tagline": "Pink-city heritage & colourful bazaars",
+    "description": "Palaces, hilltop forts, craft markets and Rajasthani food in the Pink City.",
+    "budget": "\u20b92,000\u20133,800",
+    "days": 3,
+    "image": "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=1200",
+    "accent": "#d98b76"
+  },
+  {
+    "id": "manali",
+    "name": "Manali",
+    "state": "Himachal Pradesh",
+    "tagline": "Mountain air & pine-scented trails",
+    "description": "A Himalayan base for valley walks, caf\u00e9s, snowy viewpoints and slow mountain days.",
+    "budget": "\u20b93,000\u20135,500",
+    "days": 5,
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1200",
+    "accent": "#80a99b"
+  },
+  {
+    "id": "udaipur",
+    "name": "Udaipur",
+    "state": "Rajasthan",
+    "tagline": "Lakeside evenings & royal architecture",
+    "description": "Romantic lake promenades, old-city havelis, gardens and sunset terraces.",
+    "budget": "\u20b92,400\u20134,200",
+    "days": 3,
+    "image": "https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=1200",
+    "accent": "#d9b56d"
+  },
+  {
+    "id": "munnar",
+    "name": "Munnar",
+    "state": "Kerala",
+    "tagline": "Tea gardens & misty green hills",
+    "description": "Rolling tea estates, forest viewpoints and cool highland air in Kerala.",
+    "budget": "\u20b92,800\u20134,800",
+    "days": 3,
+    "image": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?w=1200",
+    "accent": "#8cae83"
+  },
+  {
+    "id": "rishikesh",
+    "name": "Rishikesh",
+    "state": "Uttarakhand",
+    "tagline": "River calm, yoga & adventure",
+    "description": "Ganga-side caf\u00e9s, suspension bridges, forest trails and outdoor activities.",
+    "budget": "\u20b91,800\u20133,500",
+    "days": 3,
+    "image": "https://images.unsplash.com/photo-1589307357647-7d5b9f1b4a4b?w=1200",
+    "accent": "#79a9a2"
+  },
+  {
+    "id": "hampi",
+    "name": "Hampi",
+    "state": "Karnataka",
+    "tagline": "Ancient ruins in a surreal boulder landscape",
+    "description": "A UNESCO-listed landscape of temples, stone monuments and dramatic rocky horizons.",
+    "budget": "\u20b91,700\u20133,200",
+    "days": 2,
+    "image": "https://images.unsplash.com/photo-1600100397608-f0108ef1e9e8?w=1200",
+    "accent": "#c89b72"
+  },
+  {
+    "id": "leh",
+    "name": "Leh",
+    "state": "Ladakh",
+    "tagline": "High-altitude roads & stark Himalayan beauty",
+    "description": "Monasteries, high passes, stark valleys and a slower acclimatisation-first journey.",
+    "budget": "\u20b94,000\u20137,000",
+    "days": 6,
+    "image": "https://images.unsplash.com/photo-1518002054494-3a6f94352e9d?w=1200",
+    "accent": "#8da8bd"
+  }
+]

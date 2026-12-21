@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "goa-attraction-1",
+    "destination_id": "goa",
+    "category": "attraction",
+    "name": "Fontainhas Heritage Quarter",
+    "area": "Panaji",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.6,
+    "tags": [
+      "heritage",
+      "walk"
+    ],
+    "description": "Colourful lanes and old Portuguese-era fa\u00e7ades.",
+    "demo_data": true
+  },
+  {
+    "id": "goa-attraction-2",
+    "destination_id": "goa",
+    "category": "attraction",
+    "name": "Dona Paula Viewpoint",
+    "area": "Panaji",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.3,
+    "tags": [
+      "viewpoint",
+      "sunset"
+    ],
+    "description": "A breezy headland with wide sea views.",
+    "demo_data": true
+  },
+  {
+    "id": "goa-attraction-3",
+    "destination_id": "goa",
+    "category": "attraction",
+    "name": "Candolim Beach",
+    "area": "North Goa",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.5,
+    "tags": [
+      "beach",
+      "relax"
+    ],
+    "description": "A long sandy stretch for an easy beach day.",
+    "demo_data": true
+  },
+  {
+    "id": "goa-attraction-4",
+    "destination_id": "goa",
+    "category": "attraction",
+    "name": "Chapora Fort",
+    "area": "Vagator",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.5,
+    "tags": [
+      "fort",
+      "sunset"
+    ],
+    "description": "Laterite ramparts overlooking the coast.",
+    "demo_data": true
+  },
+  {
+    "id": "goa-attraction-5",
+    "destination_id": "goa",
+    "category": "attraction",
+    "name": "Basilica of Bom Jesus",
+    "area": "Old Goa",
+    "price_min": 50,
+    "price_max": 50,
+    "rating": 4.7,
+    "tags": [
+      "heritage",
+      "architecture"
+    ],
+    "description": "A landmark church in historic Old Goa.",
+    "demo_data": true
+  },
+  {
+    "id": "goa-attraction-6",
+    "destination_id": "goa",
+    "category": "attraction",
+    "name": "Ashwem Beach",
+    "area": "Mandrem",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.4,
+    "tags": [
+      "beach",
+      "quiet"
+    ],
+    "description": "A quieter beach option for a slow afternoon.",
+    "demo_data": true
+  },
+  {
+    "id": "goa-hotel-1",
+    "destination_id": "goa",
+    "category": "hotel",
+    "name": "Palm Courtyard Stay",
+    "area": "Candolim",
+    "price_min": 2200,
+    "price_max": 3600,
+    "rating": 4.3,
+    "tags": [
+      "pool",
+      "couple"
+    ],
+    "description": "Demo boutique stay with pool access.",
+    "demo_data": true
+  },
+  {
+    "id": "goa-hotel-2",
+    "destination_id": "goa",
+    "category": "hotel",
+    "name": "Fontainhas House",
+    "area": "Panaji",
+    "price_min": 1800,
+    "price_max": 2900,
+    "rating": 4.1,
+    "tags": [
+      "heritage",
+      "city"
+    ],
+    "description": "Demo heritage-style guesthouse.",
+    "demo_data": true
+  },
+  {
+    "id": "goa-hotel-3",
+    "destination_id": "goa",
+    "category": "hotel",
+    "name": "Coastline Nest",
+    "area": "Morjim",
+    "price_min": 2800,
+    "price_max": 4500,
+    "rating": 4.5,
+    "tags": [
+      "beach",
+      "family"
+    ],
+    "description": "Demo coastal stay near the beach.",
+    "demo_data": true
+  },
+  {
+    "id": "jaipur-attraction-1",
+    "destination_id": "jaipur",
+    "category": "attraction",
+    "name": "Amber Fort",
+    "area": "Amer",
+    "price_min": 100,
+    "price_max": 100,
+    "rating": 4.8,
+    "tags": [
+      "fort",
+      "history"
+    ],
+    "description": "Hilltop palace complex with courtyards.",
+    "demo_data": true
+  },
+  {
+    "id": "jaipur-attraction-2",
+    "destination_id": "jaipur",
+    "category": "attraction",
+    "name": "Hawa Mahal",
+    "area": "Pink City",
+    "price_min": 50,
+    "price_max": 50,
+    "rating": 4.6,
+    "tags": [
+      "architecture",
+      "photo"
+    ],
+    "description": "Iconic honeycomb fa\u00e7ade in the old city.",
+    "demo_data": true
+  },
+  {
+    "id": "jaipur-attraction-3",
+    "destination_id": "jaipur",
+    "category": "attraction",
+    "name": "City Palace",
+    "area": "Pink City",
+    "price_min": 200,
+    "price_max": 200,
+    "rating": 4.5,
+    "tags": [
+      "museum",
+      "history"
+    ],
+    "description": "Royal residence and museum courtyards.",
+    "demo_data": true
+  },
+  {
+    "id": "jaipur-attraction-4",
+    "destination_id": "jaipur",
+    "category": "attraction",
+    "name": "Jantar Mantar",
+    "area": "Pink City",
+    "price_min": 50,
+    "price_max": 50,
+    "rating": 4.4,
+    "tags": [
+      "science",
+      "heritage"
+    ],
+    "description": "Historic astronomical instruments.",
+    "demo_data": true
+  },
+  {
+    "id": "jaipur-attraction-5",
+    "destination_id": "jaipur",
+    "category": "attraction",
+    "name": "Nahargarh Fort",
+    "area": "Aravalli Hills",
+    "price_min": 50,
+    "price_max": 50,
+    "rating": 4.5,
+    "tags": [
+      "sunset",
+      "viewpoint"
+    ],
+    "description": "Panoramic views over Jaipur.",
+    "demo_data": true
+  },
+  {
+    "id": "jaipur-attraction-6",
+    "destination_id": "jaipur",
+    "category": "attraction",
+    "name": "Patrika Gate",
+    "area": "Jawahar Circle",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.6,
+    "tags": [
+      "architecture",
+      "photo"
+    ],
+    "description": "Colourful painted gateway and photo stop.",
+    "demo_data": true
+  },
+  {
+    "id": "jaipur-hotel-1",
+    "destination_id": "jaipur",
+    "category": "hotel",
+    "name": "Rose Courtyard Inn",
+    "area": "Bani Park",
+    "price_min": 1700,
+    "price_max": 2800,
+    "rating": 4.2,
+    "tags": [
+      "budget",
+      "pool"
+    ],
+    "description": "Demo courtyard hotel.",
+    "demo_data": true
+  },
+  {
+    "id": "jaipur-hotel-2",
+    "destination_id": "jaipur",
+    "category": "hotel",
+    "name": "Amber View Residency",
+    "area": "Amer Road",
+    "price_min": 2300,
+    "price_max": 3900,
+    "rating": 4.4,
+    "tags": [
+      "view",
+      "family"
+    ],
+    "description": "Demo stay with fort-side views.",
+    "demo_data": true
+  },
+  {
+    "id": "jaipur-hotel-3",
+    "destination_id": "jaipur",
+    "category": "hotel",
+    "name": "Old City Haveli",
+    "area": "Pink City",
+    "price_min": 2600,
+    "price_max": 4200,
+    "rating": 4.5,
+    "tags": [
+      "heritage",
+      "couple"
+    ],
+    "description": "Demo haveli-inspired accommodation.",
+    "demo_data": true
+  },
+  {
+    "id": "manali-attraction-1",
+    "destination_id": "manali",
+    "category": "attraction",
+    "name": "Hidimba Devi Temple",
+    "area": "Old Manali",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.7,
+    "tags": [
+      "temple",
+      "forest"
+    ],
+    "description": "Wooden temple set among tall deodar trees.",
+    "demo_data": true
+  },
+  {
+    "id": "manali-attraction-2",
+    "destination_id": "manali",
+    "category": "attraction",
+    "name": "Old Manali Lane",
+    "area": "Old Manali",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.5,
+    "tags": [
+      "caf\u00e9",
+      "walk"
+    ],
+    "description": "A relaxed lane of caf\u00e9s and small shops.",
+    "demo_data": true
+  },
+  {
+    "id": "manali-attraction-3",
+    "destination_id": "manali",
+    "category": "attraction",
+    "name": "Vashisht Hot Springs",
+    "area": "Vashisht",
+    "price_min": 30,
+    "price_max": 30,
+    "rating": 4.2,
+    "tags": [
+      "wellness",
+      "village"
+    ],
+    "description": "Traditional hot spring area.",
+    "demo_data": true
+  },
+  {
+    "id": "manali-attraction-4",
+    "destination_id": "manali",
+    "category": "attraction",
+    "name": "Jogini Falls Trail",
+    "area": "Vashisht",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.5,
+    "tags": [
+      "waterfall",
+      "trek"
+    ],
+    "description": "A short hike to a forest waterfall.",
+    "demo_data": true
+  },
+  {
+    "id": "manali-attraction-5",
+    "destination_id": "manali",
+    "category": "attraction",
+    "name": "Sethan Viewpoint",
+    "area": "Sethan",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.6,
+    "tags": [
+      "mountain",
+      "viewpoint"
+    ],
+    "description": "Open mountain scenery above the valley.",
+    "demo_data": true
+  },
+  {
+    "id": "manali-attraction-6",
+    "destination_id": "manali",
+    "category": "attraction",
+    "name": "Mall Road",
+    "area": "Manali Centre",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.1,
+    "tags": [
+      "shopping",
+      "food"
+    ],
+    "description": "Central promenade for an evening stroll.",
+    "demo_data": true
+  },
+  {
+    "id": "manali-hotel-1",
+    "destination_id": "manali",
+    "category": "hotel",
+    "name": "Cedar Ridge Lodge",
+    "area": "Old Manali",
+    "price_min": 2600,
+    "price_max": 4300,
+    "rating": 4.4,
+    "tags": [
+      "mountain",
+      "couple"
+    ],
+    "description": "Demo lodge with valley-facing rooms.",
+    "demo_data": true
+  },
+  {
+    "id": "manali-hotel-2",
+    "destination_id": "manali",
+    "category": "hotel",
+    "name": "Riverbend Rooms",
+    "area": "Aleo",
+    "price_min": 1800,
+    "price_max": 3000,
+    "rating": 4.1,
+    "tags": [
+      "budget",
+      "river"
+    ],
+    "description": "Demo guesthouse near the river.",
+    "demo_data": true
+  },
+  {
+    "id": "manali-hotel-3",
+    "destination_id": "manali",
+    "category": "hotel",
+    "name": "Pine View Retreat",
+    "area": "Naggar Road",
+    "price_min": 3200,
+    "price_max": 5200,
+    "rating": 4.6,
+    "tags": [
+      "quiet",
+      "family"
+    ],
+    "description": "Demo retreat among pine slopes.",
+    "demo_data": true
+  },
+  {
+    "id": "udaipur-attraction-1",
+    "destination_id": "udaipur",
+    "category": "attraction",
+    "name": "City Palace",
+    "area": "Lake Pichola",
+    "price_min": 200,
+    "price_max": 200,
+    "rating": 4.7,
+    "tags": [
+      "palace",
+      "heritage"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "udaipur-attraction-2",
+    "destination_id": "udaipur",
+    "category": "attraction",
+    "name": "Bagore Ki Haveli",
+    "area": "Gangaur Ghat",
+    "price_min": 100,
+    "price_max": 100,
+    "rating": 4.4,
+    "tags": [
+      "museum",
+      "culture"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "udaipur-attraction-3",
+    "destination_id": "udaipur",
+    "category": "attraction",
+    "name": "Sajjangarh Monsoon Palace",
+    "area": "Bansdara",
+    "price_min": 100,
+    "price_max": 100,
+    "rating": 4.5,
+    "tags": [
+      "sunset",
+      "viewpoint"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "udaipur-attraction-4",
+    "destination_id": "udaipur",
+    "category": "attraction",
+    "name": "Jagdish Temple",
+    "area": "Old City",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.6,
+    "tags": [
+      "temple",
+      "architecture"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "udaipur-attraction-5",
+    "destination_id": "udaipur",
+    "category": "attraction",
+    "name": "Fateh Sagar Lake",
+    "area": "Fateh Sagar",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.5,
+    "tags": [
+      "lake",
+      "walk"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "udaipur-attraction-6",
+    "destination_id": "udaipur",
+    "category": "attraction",
+    "name": "Saheliyon Ki Bari",
+    "area": "Panchwati",
+    "price_min": 30,
+    "price_max": 30,
+    "rating": 4.3,
+    "tags": [
+      "garden",
+      "relax"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "munnar-attraction-1",
+    "destination_id": "munnar",
+    "category": "attraction",
+    "name": "Eravikulam National Park",
+    "area": "Rajamalai",
+    "price_min": 200,
+    "price_max": 200,
+    "rating": 4.5,
+    "tags": [
+      "nature",
+      "wildlife"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "munnar-attraction-2",
+    "destination_id": "munnar",
+    "category": "attraction",
+    "name": "Mattupetty Dam",
+    "area": "Mattupetty",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.2,
+    "tags": [
+      "lake",
+      "viewpoint"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "munnar-attraction-3",
+    "destination_id": "munnar",
+    "category": "attraction",
+    "name": "Top Station",
+    "area": "Vattavada Road",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.6,
+    "tags": [
+      "viewpoint",
+      "sunrise"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "munnar-attraction-4",
+    "destination_id": "munnar",
+    "category": "attraction",
+    "name": "Tea Museum",
+    "area": "Nallathanni",
+    "price_min": 125,
+    "price_max": 125,
+    "rating": 4.2,
+    "tags": [
+      "tea",
+      "museum"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "munnar-attraction-5",
+    "destination_id": "munnar",
+    "category": "attraction",
+    "name": "Kundala Lake",
+    "area": "Kundala",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.3,
+    "tags": [
+      "lake",
+      "relax"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "munnar-attraction-6",
+    "destination_id": "munnar",
+    "category": "attraction",
+    "name": "Pothamedu Viewpoint",
+    "area": "Pothamedu",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.4,
+    "tags": [
+      "viewpoint",
+      "tea"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "rishikesh-attraction-1",
+    "destination_id": "rishikesh",
+    "category": "attraction",
+    "name": "Triveni Ghat",
+    "area": "Mayakund",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.5,
+    "tags": [
+      "river",
+      "evening"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "rishikesh-attraction-2",
+    "destination_id": "rishikesh",
+    "category": "attraction",
+    "name": "Ram Jhula",
+    "area": "Swargashram",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.5,
+    "tags": [
+      "bridge",
+      "walk"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "rishikesh-attraction-3",
+    "destination_id": "rishikesh",
+    "category": "attraction",
+    "name": "Beatles Ashram",
+    "area": "Swargashram",
+    "price_min": 150,
+    "price_max": 150,
+    "rating": 4.4,
+    "tags": [
+      "art",
+      "history"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "rishikesh-attraction-4",
+    "destination_id": "rishikesh",
+    "category": "attraction",
+    "name": "Neer Garh Waterfall",
+    "area": "Tapovan",
+    "price_min": 50,
+    "price_max": 50,
+    "rating": 4.3,
+    "tags": [
+      "waterfall",
+      "trek"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "rishikesh-attraction-5",
+    "destination_id": "rishikesh",
+    "category": "attraction",
+    "name": "Parmarth Niketan",
+    "area": "Swargashram",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.6,
+    "tags": [
+      "ashram",
+      "culture"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "rishikesh-attraction-6",
+    "destination_id": "rishikesh",
+    "category": "attraction",
+    "name": "Kunjapuri Viewpoint",
+    "area": "Narendra Nagar",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.7,
+    "tags": [
+      "sunrise",
+      "viewpoint"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "hampi-attraction-1",
+    "destination_id": "hampi",
+    "category": "attraction",
+    "name": "Virupaksha Temple",
+    "area": "Hampi Bazaar",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.8,
+    "tags": [
+      "temple",
+      "heritage"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "hampi-attraction-2",
+    "destination_id": "hampi",
+    "category": "attraction",
+    "name": "Vittala Temple",
+    "area": "Hampi",
+    "price_min": 40,
+    "price_max": 40,
+    "rating": 4.8,
+    "tags": [
+      "architecture",
+      "heritage"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "hampi-attraction-3",
+    "destination_id": "hampi",
+    "category": "attraction",
+    "name": "Stone Chariot",
+    "area": "Vittala Complex",
+    "price_min": 40,
+    "price_max": 40,
+    "rating": 4.8,
+    "tags": [
+      "architecture",
+      "photo"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "hampi-attraction-4",
+    "destination_id": "hampi",
+    "category": "attraction",
+    "name": "Hemakuta Hill",
+    "area": "Hampi",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.6,
+    "tags": [
+      "sunset",
+      "viewpoint"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "hampi-attraction-5",
+    "destination_id": "hampi",
+    "category": "attraction",
+    "name": "Lotus Mahal",
+    "area": "Zenana Enclosure",
+    "price_min": 40,
+    "price_max": 40,
+    "rating": 4.5,
+    "tags": [
+      "palace",
+      "architecture"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "hampi-attraction-6",
+    "destination_id": "hampi",
+    "category": "attraction",
+    "name": "Matanga Hill",
+    "area": "Hampi",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.7,
+    "tags": [
+      "sunrise",
+      "trek"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "leh-attraction-1",
+    "destination_id": "leh",
+    "category": "attraction",
+    "name": "Shanti Stupa",
+    "area": "Changspa",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.7,
+    "tags": [
+      "monastery",
+      "viewpoint"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "leh-attraction-2",
+    "destination_id": "leh",
+    "category": "attraction",
+    "name": "Leh Palace",
+    "area": "Old Town",
+    "price_min": 100,
+    "price_max": 100,
+    "rating": 4.4,
+    "tags": [
+      "heritage",
+      "museum"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "leh-attraction-3",
+    "destination_id": "leh",
+    "category": "attraction",
+    "name": "Thiksey Monastery",
+    "area": "Thiksey",
+    "price_min": 50,
+    "price_max": 50,
+    "rating": 4.7,
+    "tags": [
+      "monastery",
+      "culture"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "leh-attraction-4",
+    "destination_id": "leh",
+    "category": "attraction",
+    "name": "Hall of Fame",
+    "area": "Airport Road",
+    "price_min": 100,
+    "price_max": 100,
+    "rating": 4.6,
+    "tags": [
+      "museum",
+      "history"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "leh-attraction-5",
+    "destination_id": "leh",
+    "category": "attraction",
+    "name": "Magnetic Hill",
+    "area": "Srinagar Highway",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.2,
+    "tags": [
+      "landscape",
+      "roadtrip"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "leh-attraction-6",
+    "destination_id": "leh",
+    "category": "attraction",
+    "name": "Sangam Viewpoint",
+    "area": "Nimmu",
+    "price_min": 0,
+    "price_max": 0,
+    "rating": 4.7,
+    "tags": [
+      "river",
+      "viewpoint"
+    ],
+    "description": "Synthetic demo description for this sample destination listing.",
+    "demo_data": true
+  },
+  {
+    "id": "udaipur-hotel-1",
+    "destination_id": "udaipur",
+    "category": "hotel",
+    "name": "Udaipur Sample Stay 1",
+    "area": "Central area",
+    "price_min": 2100,
+    "price_max": 3400,
+    "rating": 4.2,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  },
+  {
+    "id": "udaipur-hotel-2",
+    "destination_id": "udaipur",
+    "category": "hotel",
+    "name": "Udaipur Sample Stay 2",
+    "area": "Central area",
+    "price_min": 2600,
+    "price_max": 4000,
+    "rating": 4.4,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  },
+  {
+    "id": "udaipur-hotel-3",
+    "destination_id": "udaipur",
+    "category": "hotel",
+    "name": "Udaipur Sample Stay 3",
+    "area": "Central area",
+    "price_min": 3100,
+    "price_max": 4600,
+    "rating": 4.6,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  },
+  {
+    "id": "munnar-hotel-1",
+    "destination_id": "munnar",
+    "category": "hotel",
+    "name": "Munnar Sample Stay 1",
+    "area": "Central area",
+    "price_min": 2100,
+    "price_max": 3400,
+    "rating": 4.2,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  },
+  {
+    "id": "munnar-hotel-2",
+    "destination_id": "munnar",
+    "category": "hotel",
+    "name": "Munnar Sample Stay 2",
+    "area": "Central area",
+    "price_min": 2600,
+    "price_max": 4000,
+    "rating": 4.4,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  },
+  {
+    "id": "munnar-hotel-3",
+    "destination_id": "munnar",
+    "category": "hotel",
+    "name": "Munnar Sample Stay 3",
+    "area": "Central area",
+    "price_min": 3100,
+    "price_max": 4600,
+    "rating": 4.6,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  },
+  {
+    "id": "rishikesh-hotel-1",
+    "destination_id": "rishikesh",
+    "category": "hotel",
+    "name": "Rishikesh Sample Stay 1",
+    "area": "Central area",
+    "price_min": 2100,
+    "price_max": 3400,
+    "rating": 4.2,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  },
+  {
+    "id": "rishikesh-hotel-2",
+    "destination_id": "rishikesh",
+    "category": "hotel",
+    "name": "Rishikesh Sample Stay 2",
+    "area": "Central area",
+    "price_min": 2600,
+    "price_max": 4000,
+    "rating": 4.4,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  },
+  {
+    "id": "rishikesh-hotel-3",
+    "destination_id": "rishikesh",
+    "category": "hotel",
+    "name": "Rishikesh Sample Stay 3",
+    "area": "Central area",
+    "price_min": 3100,
+    "price_max": 4600,
+    "rating": 4.6,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  },
+  {
+    "id": "hampi-hotel-1",
+    "destination_id": "hampi",
+    "category": "hotel",
+    "name": "Hampi Sample Stay 1",
+    "area": "Central area",
+    "price_min": 2100,
+    "price_max": 3400,
+    "rating": 4.2,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  },
+  {
+    "id": "hampi-hotel-2",
+    "destination_id": "hampi",
+    "category": "hotel",
+    "name": "Hampi Sample Stay 2",
+    "area": "Central area",
+    "price_min": 2600,
+    "price_max": 4000,
+    "rating": 4.4,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  },
+  {
+    "id": "hampi-hotel-3",
+    "destination_id": "hampi",
+    "category": "hotel",
+    "name": "Hampi Sample Stay 3",
+    "area": "Central area",
+    "price_min": 3100,
+    "price_max": 4600,
+    "rating": 4.6,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  },
+  {
+    "id": "leh-hotel-1",
+    "destination_id": "leh",
+    "category": "hotel",
+    "name": "Leh Sample Stay 1",
+    "area": "Central area",
+    "price_min": 2100,
+    "price_max": 3400,
+    "rating": 4.2,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  },
+  {
+    "id": "leh-hotel-2",
+    "destination_id": "leh",
+    "category": "hotel",
+    "name": "Leh Sample Stay 2",
+    "area": "Central area",
+    "price_min": 2600,
+    "price_max": 4000,
+    "rating": 4.4,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  },
+  {
+    "id": "leh-hotel-3",
+    "destination_id": "leh",
+    "category": "hotel",
+    "name": "Leh Sample Stay 3",
+    "area": "Central area",
+    "price_min": 3100,
+    "price_max": 4600,
+    "rating": 4.6,
+    "tags": [
+      "demo",
+      "stay"
+    ],
+    "description": "Synthetic sample accommodation; confirm real availability separately.",
+    "demo_data": true
+  }
+]
