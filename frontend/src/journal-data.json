@@ -1,0 +1,84 @@
+{
+  "lengths": {
+    "goa": 5,
+    "jaipur": 5,
+    "manali": 5,
+    "udaipur": 5,
+    "munnar": 5,
+    "rishikesh": 5,
+    "hampi": 5,
+    "leh": 5
+  },
+  "hampiDays": [
+    {
+      "stops": [
+        {
+          "name": "Achyutaraya Temple",
+          "area": "Sacred Centre East",
+          "source": "https://kstdc.co/wp-content/uploads/2024/09/Karnataka-Travel-Guide.pdf#page=169"
+        },
+        {
+          "name": "Matanga Hill",
+          "area": "Hampi Bazaar",
+          "source": "https://karnatakatourism.org/en/destinations/hampi/"
+        }
+      ]
+    },
+    {
+      "stops": [
+        {
+          "name": "Hampi Bazaar Ruins",
+          "area": "Sacred Centre",
+          "source": "https://karnatakatourism.org/en/attractions/hampi-bazaar-royal-enclosure/"
+        },
+        {
+          "name": "Virupaksha Temple",
+          "area": "Hampi Bazaar",
+          "source": "https://karnatakatourism.org/en/destinations/hampi/"
+        }
+      ]
+    },
+    {
+      "stops": [
+        {
+          "name": "Hemakuta Hill",
+          "area": "Sacred Centre",
+          "source": "https://karnatakatourism.org/en/destinations/hampi/"
+        },
+        {
+          "name": "Sasivekalu Ganesha",
+          "area": "Hemakuta Foothills",
+          "source": "https://karnatakatourism.org/en/destinations/hampi/"
+        }
+      ]
+    },
+    {
+      "stops": [
+        {
+          "name": "Kadalekalu Ganesha",
+          "area": "Hemakuta Foothills",
+          "source": "https://karnatakatourism.org/en/destinations/hampi/"
+        },
+        {
+          "name": "Lakshmi Narasimha and Badavilinga",
+          "area": "Krishna Precinct",
+          "source": "https://karnatakatourism.org/en/destinations/hampi/"
+        }
+      ]
+    },
+    {
+      "stops": [
+        {
+          "name": "Krishna Temple",
+          "area": "Krishna Precinct",
+          "source": "https://kstdc.co/wp-content/uploads/2024/09/Karnataka-Travel-Guide.pdf#page=169"
+        },
+        {
+          "name": "Underground Shiva Temple",
+          "area": "Royal Centre",
+          "source": "https://kstdc.co/wp-content/uploads/2024/09/Karnataka-Travel-Guide.pdf#page=174"
+        }
+      ]
+    }
+  ]
+}

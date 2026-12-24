@@ -21,6 +21,11 @@ def settings():
     collection='travyy_'+hashlib.sha256((model+'|'+json.dumps(KNOWLEDGE,sort_keys=True,ensure_ascii=False)).encode()).hexdigest()[:24]
     return base,model,path,collection
 
+def planning_limit(destination):
+    # The catalogue is deliberately small. A plan needs the entire scoped
+    # candidate set so affordable alternatives aren't lost in a top-k cutoff.
+    return max(1,sum(p['destination_id']==destination for p in KNOWLEDGE))
+
 def enabled(): return os.getenv('TRAVYY_RAG_ENABLED','1').lower() in ('1','true','yes')
 def document(p):
     return f"{p['name']} | {p['destination_id']} | {p['area']} | {' '.join(p['tags'])}. {p['description']}"
@@ -51,15 +56,20 @@ def ready_collection():
 def status():
     _,model,_,_=settings()
     ready=enabled() and ready_collection() is not None
-    return {'enabled':enabled(),'ready':ready,'embedding_model':model,'records':len(KNOWLEDGE),'mode':'vector' if ready else 'keyword','notice':'Index built; Ollama must be running for queries.' if ready else 'Source-backed keyword retrieval available. Build the local index with python -m app.rag build.'}
+    return {'enabled':enabled(),'ready':ready,'embedding_model':model,'records':len(KNOWLEDGE),'destination_records':{d:sum(p['destination_id']==d for p in KNOWLEDGE) for d in sorted({p['destination_id'] for p in KNOWLEDGE})},'mode':'vector' if ready else 'keyword','notice':'Index built; Ollama must be running for queries.' if ready else 'Source-backed keyword retrieval available. Build the local index with python -m app.rag build.'}
 
-def build():
+def build(progress=False):
     """Run offline from the backend directory after pulling the embedding model."""
     _,_,_,name=settings()
     with LOCK:
         c=client().get_or_create_collection(name,embedding_function=None,metadata={'hnsw:space':'cosine'})
+        existing=set(c.get(include=[])['ids'])
         for start in range(0,len(KNOWLEDGE),8):
-            batch=KNOWLEDGE[start:start+8]
+            batch=[p for p in KNOWLEDGE[start:start+8] if p['id'] not in existing]
+            if not batch: continue
+            if progress:
+                import sys
+                print(f"Indexing records {start+1}–{min(start+8,len(KNOWLEDGE))} of {len(KNOWLEDGE)}...",file=sys.stderr,flush=True)
             docs=[document(p) for p in batch]
             c.upsert(ids=[p['id'] for p in batch],documents=docs,embeddings=embed(docs),
                 metadatas=[{'destination':p['destination_id'],'source_url':p['source_url']} for p in batch])
@@ -100,7 +110,7 @@ def retrieve(query,destination=None,dna=None,limit=6,use_vector=True,diagnostics
         diag['fallback_reason']=type(exc).__name__
     return fallback,'keyword'
 def sources(rows):
-    return [{'id':p['id'],'name':p['name'],'url':p['source_url'],'checked':p['source_checked']} for p in (BY_ID[i] for i in dict.fromkeys(r['id'] for r in rows) if i in BY_ID)]
+    return [{'id':p['id'],'name':p['name'],'url':p['source_url'],'checked':p['source_checked'],**({'fee_url':p['fee_source_url'],'fee_status':p.get('entry_fee_status')} if p.get('fee_source_url') else {})} for p in (BY_ID[i] for i in dict.fromkeys(r['id'] for r in rows) if i in BY_ID)]
 def facts(rows):
     return [{'id':p['id'],'name':p['name'],'destination':p['destination_id'],'area':p['area'],'description':p['description'],
         'tags':p['tags'],'source_url':p['source_url'],'entry_fee_inr':p['entry_fee_inr'],'opening_hours':p['opening_hours'],'entry_fee_note':p.get('entry_fee_note')} for p in rows]
@@ -110,4 +120,4 @@ if __name__=='__main__':
     load_dotenv(ROOT/'.env')
     action=sys.argv[1] if len(sys.argv)>1 else 'status'
     if action not in ('build','status'): raise SystemExit('Use python -m app.rag build|status')
-    print(json.dumps(build() if action=='build' else status(),indent=2))
+    print(json.dumps(build(progress=True) if action=='build' else status(),indent=2))

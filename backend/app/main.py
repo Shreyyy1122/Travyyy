@@ -35,7 +35,7 @@ def user(authorization: Optional[str]=Header(None)):
   if not exists: raise ValueError()
   return uid
  except Exception: raise HTTPException(401,'Invalid or expired session')
-app=FastAPI(title='Travyy API',version='0.5.1',description='Source-backed travel knowledge and deterministic itinerary planning.')
+app=FastAPI(title='Travyy API',version='0.6.2',description='Source-backed travel knowledge and deterministic itinerary planning.')
 app.add_middleware(CORSMiddleware,allow_origins=os.getenv('TRAVYY_CORS_ORIGINS','http://localhost:5173,http://127.0.0.1:5173').split(','),allow_credentials=False,allow_methods=['*'],allow_headers=['*'])
 @app.on_event('startup')
 def startup(): init()
@@ -98,7 +98,7 @@ def plan(x:Plan,uid:int=Depends(user)):
  if profile and x.interests is not None:
   retrieval_profile=profile.model_copy(update={'interests':x.interests})
  diag={}
- rows,retrieval=rag.retrieve(f"{x.destination} {' '.join(x.interests or [])} trip",dest['id'] if dest else None,retrieval_profile,limit=12,use_vector=bool(dest) and ai.config()[0]!='catalogue',diagnostics=diag)
+ rows,retrieval=rag.retrieve(f"{x.destination} {' '.join(x.interests or [])} trip",dest['id'] if dest else None,retrieval_profile,limit=rag.planning_limit(dest['id']) if dest else 12,use_vector=bool(dest) and ai.config()[0]!='catalogue',diagnostics=diag)
  rows=ai.canonical_rows(rows,dest['id']) if dest else []
  try: result=build_plan(x,profile,retrieved_ids=[p['id'] for p in rows])
  except ValueError as e: raise HTTPException(404,str(e))
@@ -177,9 +177,15 @@ def chat(request:ChatRequest,authorization:Optional[str]=Header(None)):
  supplied=[m.model_dump() for m in request.messages]
  context=(saved+supplied)[-30:] if len(supplied)==1 else supplied[-30:]
  messages=[ChatMessage(role=m['role'],content=m['content'][:3000]) for m in context]
- result=ai.reply(messages,profile,prior,allow_model=uid is not None)
+ # Use only server-side structured state for authenticated latest-message requests.
+ # Older clients and guests can replay their user turns from supplied history.
+ prior_state=None
+ if uid and len(supplied)==1:
+  previous=next((m for m in reversed(saved) if m.get('role')=='assistant'),None)
+  if previous is not None and 'conversation_state' in previous: prior_state=previous['conversation_state']
+ result=ai.reply(messages,profile,prior,allow_model=uid is not None,prior_state=prior_state)
  if uid:
-  record={'role':'assistant','content':result['reply'],'destination_id':result.get('destination_id'),'mode':result.get('mode'),'draft':result.get('draft'),'provider_warning':result.get('provider_warning'),'sources':result.get('sources',[]),'retrieval_mode':result.get('retrieval_mode'),'rag_diagnostics':result.get('rag_diagnostics'),'budget_summary':result.get('budget_summary'),'itinerary':result.get('itinerary'),'groups':result.get('groups')}
+  record={'role':'assistant','content':result['reply'],'destination_id':result.get('destination_id'),'mode':result.get('mode'),'draft':result.get('draft'),'provider_warning':result.get('provider_warning'),'sources':result.get('sources',[]),'retrieval_mode':result.get('retrieval_mode'),'rag_diagnostics':result.get('rag_diagnostics'),'budget_summary':result.get('budget_summary'),'itinerary':result.get('itinerary'),'groups':result.get('groups'),'conversation_state':result.get('conversation_state',{}),'suggestions':result.get('suggestions',[]),'missing_fields':result.get('missing_fields',[]),'alternatives':result.get('alternatives',[]),'plan_settings':result.get('plan_settings'),'warnings':result.get('warnings',[])}
   merged=(context+[record])[-30:]
   c=db()
   try:
